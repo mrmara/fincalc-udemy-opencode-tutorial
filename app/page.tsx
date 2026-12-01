@@ -19,7 +19,7 @@ import {
 } from "lucide-react";
 
 import { Badge } from "@/components/ui/badge";
-import { Button } from "@/components/ui/button";
+import { buttonVariants } from "@/components/ui/button";
 import {
   Card,
   CardContent,
@@ -98,35 +98,38 @@ export default function Home() {
             FinCalc
           </Link>
           <nav className="hidden items-center gap-1 md:flex">
-            <Button variant="ghost" size="sm" render={<Link href="#features" />}>
+            <Link
+              href="#features"
+              className={buttonVariants({ variant: "ghost", size: "sm" })}
+            >
               Features
-            </Button>
-            <Button
-              variant="ghost"
-              size="sm"
-              render={<Link href="#mortgage" />}
+            </Link>
+            <Link
+              href="#mortgage"
+              className={buttonVariants({ variant: "ghost", size: "sm" })}
             >
               Mortgage
-            </Button>
-            <Button
-              variant="ghost"
-              size="sm"
-              render={<Link href="#compound-interest" />}
+            </Link>
+            <Link
+              href="#compound-interest"
+              className={buttonVariants({ variant: "ghost", size: "sm" })}
             >
               Compound interest
-            </Button>
-            <Button
-              variant="ghost"
-              size="sm"
-              render={<Link href="#how-it-works" />}
+            </Link>
+            <Link
+              href="#how-it-works"
+              className={buttonVariants({ variant: "ghost", size: "sm" })}
             >
               How it works
-            </Button>
+            </Link>
           </nav>
-          <Button size="sm" render={<Link href="#features" />}>
+          <Link
+            href="#features"
+            className={buttonVariants({ size: "sm" })}
+          >
             Start calculating
             <ArrowRight data-icon="inline-end" />
-          </Button>
+          </Link>
         </div>
       </header>
 
@@ -151,17 +154,19 @@ export default function Home() {
                 confident decisions without the spreadsheet headache.
               </p>
               <div className="flex flex-col gap-3 sm:flex-row">
-                <Button size="lg" render={<Link href="#features" />}>
+                <Link
+                  href="#features"
+                  className={buttonVariants({ size: "lg" })}
+                >
                   Explore the calculators
                   <ArrowRight data-icon="inline-end" />
-                </Button>
-                <Button
-                  size="lg"
-                  variant="outline"
-                  render={<Link href="#how-it-works" />}
+                </Link>
+                <Link
+                  href="#how-it-works"
+                  className={buttonVariants({ variant: "outline", size: "lg" })}
                 >
                   See how it works
-                </Button>
+                </Link>
               </div>
               <div className="flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-muted-foreground">
                 <span className="flex items-center gap-2">
@@ -320,10 +325,10 @@ export default function Home() {
                   </div>
                 </CardContent>
                 <CardFooter>
-                  <Button render={<Link href="#mortgage" />}>
+                  <Link href="#mortgage" className={buttonVariants()}>
                     Plan your mortgage
                     <ArrowRight data-icon="inline-end" />
-                  </Button>
+                  </Link>
                 </CardFooter>
               </Card>
 
@@ -366,10 +371,13 @@ export default function Home() {
                   </div>
                 </CardContent>
                 <CardFooter>
-                  <Button render={<Link href="#compound-interest" />}>
+                  <Link
+                    href="#compound-interest"
+                    className={buttonVariants()}
+                  >
                     Project your savings
                     <ArrowRight data-icon="inline-end" />
-                  </Button>
+                  </Link>
                 </CardFooter>
               </Card>
             </div>
@@ -451,18 +459,20 @@ export default function Home() {
                 than a minute to see where your money could go.
               </p>
               <div className="flex flex-col gap-3 sm:flex-row">
-                <Button size="lg" render={<Link href="#mortgage" />}>
+                <Link
+                  href="#mortgage"
+                  className={buttonVariants({ size: "lg" })}
+                >
                   <House data-icon="inline-start" />
                   Mortgage calculator
-                </Button>
-                <Button
-                  size="lg"
-                  variant="outline"
-                  render={<Link href="#compound-interest" />}
+                </Link>
+                <Link
+                  href="#compound-interest"
+                  className={buttonVariants({ variant: "outline", size: "lg" })}
                 >
                   <Percent data-icon="inline-start" />
                   Compound interest calculator
-                </Button>
+                </Link>
               </div>
             </div>
           </div>
@@ -478,30 +488,30 @@ export default function Home() {
             FinCalc
           </Link>
           <nav className="flex flex-wrap items-center gap-1">
-            <Button variant="ghost" size="sm" render={<Link href="#features" />}>
+            <Link
+              href="#features"
+              className={buttonVariants({ variant: "ghost", size: "sm" })}
+            >
               Features
-            </Button>
-            <Button
-              variant="ghost"
-              size="sm"
-              render={<Link href="#mortgage" />}
+            </Link>
+            <Link
+              href="#mortgage"
+              className={buttonVariants({ variant: "ghost", size: "sm" })}
             >
               Mortgage
-            </Button>
-            <Button
-              variant="ghost"
-              size="sm"
-              render={<Link href="#compound-interest" />}
+            </Link>
+            <Link
+              href="#compound-interest"
+              className={buttonVariants({ variant: "ghost", size: "sm" })}
             >
               Compound interest
-            </Button>
-            <Button
-              variant="ghost"
-              size="sm"
-              render={<Link href="#how-it-works" />}
+            </Link>
+            <Link
+              href="#how-it-works"
+              className={buttonVariants({ variant: "ghost", size: "sm" })}
             >
               How it works
-            </Button>
+            </Link>
           </nav>
         </div>
         <Separator />
