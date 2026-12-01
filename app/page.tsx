@@ -1,7 +1,6 @@
 import Link from "next/link";
 import {
   ArrowRight,
-  CalendarClock,
   Calculator,
   ChartLine,
   Check,
@@ -88,53 +87,8 @@ const benefits = [
 
 export default function Home() {
   return (
-    <div className="flex min-h-full flex-1 flex-col">
-      <header className="sticky top-0 z-50 border-b bg-background/80 backdrop-blur">
-        <div className="mx-auto flex h-16 w-full max-w-6xl items-center justify-between px-4 sm:px-6 lg:px-8">
-          <Link href="/" className="flex items-center gap-2 font-semibold">
-            <span className="flex size-8 items-center justify-center rounded-lg bg-primary text-primary-foreground">
-              <Calculator className="size-4" />
-            </span>
-            FinCalc
-          </Link>
-          <nav className="hidden items-center gap-1 md:flex">
-            <Link
-              href="#features"
-              className={buttonVariants({ variant: "ghost", size: "sm" })}
-            >
-              Features
-            </Link>
-            <Link
-              href="#mortgage"
-              className={buttonVariants({ variant: "ghost", size: "sm" })}
-            >
-              Mortgage
-            </Link>
-            <Link
-              href="#compound-interest"
-              className={buttonVariants({ variant: "ghost", size: "sm" })}
-            >
-              Compound interest
-            </Link>
-            <Link
-              href="#how-it-works"
-              className={buttonVariants({ variant: "ghost", size: "sm" })}
-            >
-              How it works
-            </Link>
-          </nav>
-          <Link
-            href="#features"
-            className={buttonVariants({ size: "sm" })}
-          >
-            Start calculating
-            <ArrowRight data-icon="inline-end" />
-          </Link>
-        </div>
-      </header>
-
-      <main className="flex-1">
-        <section className="relative overflow-hidden border-b">
+    <>
+      <section className="relative overflow-hidden border-b">
           <div
             aria-hidden="true"
             className="pointer-events-none absolute -top-32 right-0 size-96 rounded-full bg-primary/5 blur-3xl"
@@ -325,7 +279,7 @@ export default function Home() {
                   </div>
                 </CardContent>
                 <CardFooter>
-                  <Link href="#mortgage" className={buttonVariants()}>
+                  <Link href="/mortgage-repayments-calculator" className={buttonVariants()}>
                     Plan your mortgage
                     <ArrowRight data-icon="inline-end" />
                   </Link>
@@ -372,7 +326,7 @@ export default function Home() {
                 </CardContent>
                 <CardFooter>
                   <Link
-                    href="#compound-interest"
+                    href="/compound-interest-calculator"
                     className={buttonVariants()}
                   >
                     Project your savings
@@ -460,14 +414,14 @@ export default function Home() {
               </p>
               <div className="flex flex-col gap-3 sm:flex-row">
                 <Link
-                  href="#mortgage"
+                  href="/mortgage-repayments-calculator"
                   className={buttonVariants({ size: "lg" })}
                 >
                   <House data-icon="inline-start" />
                   Mortgage calculator
                 </Link>
                 <Link
-                  href="#compound-interest"
+                  href="/compound-interest-calculator"
                   className={buttonVariants({ variant: "outline", size: "lg" })}
                 >
                   <Percent data-icon="inline-start" />
@@ -477,52 +431,6 @@ export default function Home() {
             </div>
           </div>
         </section>
-      </main>
-
-      <footer className="mx-auto flex w-full max-w-6xl flex-col gap-6 px-4 py-10 sm:px-6 lg:px-8">
-        <div className="flex flex-col items-start justify-between gap-6 sm:flex-row sm:items-center">
-          <Link href="/" className="flex items-center gap-2 font-semibold">
-            <span className="flex size-8 items-center justify-center rounded-lg bg-primary text-primary-foreground">
-              <Calculator className="size-4" />
-            </span>
-            FinCalc
-          </Link>
-          <nav className="flex flex-wrap items-center gap-1">
-            <Link
-              href="#features"
-              className={buttonVariants({ variant: "ghost", size: "sm" })}
-            >
-              Features
-            </Link>
-            <Link
-              href="#mortgage"
-              className={buttonVariants({ variant: "ghost", size: "sm" })}
-            >
-              Mortgage
-            </Link>
-            <Link
-              href="#compound-interest"
-              className={buttonVariants({ variant: "ghost", size: "sm" })}
-            >
-              Compound interest
-            </Link>
-            <Link
-              href="#how-it-works"
-              className={buttonVariants({ variant: "ghost", size: "sm" })}
-            >
-              How it works
-            </Link>
-          </nav>
-        </div>
-        <Separator />
-        <div className="flex flex-col items-start justify-between gap-2 text-sm text-muted-foreground sm:flex-row sm:items-center">
-          <span>© 2026 FinCalc. For planning and illustration only.</span>
-          <span className="flex items-center gap-2">
-            <CalendarClock className="size-4" />
-            Estimates are not financial advice.
-          </span>
-        </div>
-      </footer>
-    </div>
+    </>
   );
 }
